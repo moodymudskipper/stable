@@ -16,3 +16,5 @@ Imports:
     tibble,
     tidyselect,
     vctrs
+URL: https://github.com/moodymudskipper/stable
+BugReports: https://github.com/moodymudskipper/stable/issues
